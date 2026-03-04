@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307072284948",
+    "project_id": "saftyapp-1ddf3",
+    "storage_bucket": "saftyapp-1ddf3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307072284948:android:8ce60a0448c3282bca6a01",
+        "android_client_info": {
+          "package_name": "com.example.untitled7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpryMzitYugLhd_rhhBmUJA469b-8IUaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
